@@ -6,7 +6,7 @@
   },
   "modules": {
     "path": "../flourite-source-modules",
-    "revision": "c745d87d7ba994c9e477a10a979bcc0383c74264",
+    "revision": "0ce915d21697141d536408e63248e58f4f7f4ce2",
     "branch": "flourite-full-source"
   },
   "devicetrees": {
