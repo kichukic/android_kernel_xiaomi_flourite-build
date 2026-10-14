@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="flourite-kernel" fetch="https://github.com/xiaomi-flourite-sm7635" />
+  <project path="kernel/xiaomi/flourite-build"
+           name="android_kernel_xiaomi_flourite-build" remote="flourite-kernel"
+           revision="lineage-24.0" />
+  <project path="kernel/xiaomi/sm7635"
+           name="android_kernel_xiaomi_sm7635" remote="flourite-kernel"
+           revision="131dc4ec2220c10d6bd139ca78a20390e8297238" upstream="lineage-24.0" />
+  <project path="kernel/xiaomi/flourite-source-modules"
+           name="android_kernel_xiaomi_sm7635-modules" remote="flourite-kernel"
+           revision="0ce915d21697141d536408e63248e58f4f7f4ce2" upstream="flourite-full-source" />
+  <project path="kernel/xiaomi/sm7635-devicetrees"
+           name="android_kernel_xiaomi_sm7635-devicetrees" remote="flourite-kernel"
+           revision="4f707e6247ece75914417eff0e4cc48a516cc549" upstream="lineage-24.0" />
+</manifest>
