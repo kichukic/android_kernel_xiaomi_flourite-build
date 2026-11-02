@@ -1,7 +1,7 @@
 {
   "kernel": {
     "path": "../sm7635",
-    "revision": "97c732605fdfe27864f0e16c9370244b995712f9",
+    "revision": "48c5db2fc32f3e3f04cbe71953a37dbdb5fe9371",
     "repository": "https://github.com/xiaomi-flourite-sm7635/android_kernel_xiaomi_sm7635",
     "branch": "lineage-24.0"
   },
