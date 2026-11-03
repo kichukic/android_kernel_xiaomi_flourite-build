@@ -1,6 +1,6 @@
 # Flourite source kernel
 
-Google Android 14 ACK 6.1 with Flourite drivers and device trees. The kernel,
+Google Android 14 ACK 6.1 LTS with Flourite drivers and device trees. The kernel,
 all packaged modules, DTB and DTBO are compiled together. There is no Xiaomi
 prebuilt kernel or stock module/device-tree fallback. Proprietary userspace
 and device firmware are still required.
