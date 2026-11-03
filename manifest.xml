@@ -6,7 +6,7 @@
            revision="lineage-24.0" />
   <project path="kernel/xiaomi/sm7635"
            name="android_kernel_xiaomi_sm7635" remote="flourite-kernel"
-           revision="8b824cfd7013b34e600c3022c337115e66ec73bf" upstream="lineage-24.0" />
+           revision="191feaa82d437f82093ce95547ce96d96f7f3c7d" upstream="lineage-24.0" />
   <project path="kernel/xiaomi/flourite-source-modules"
            name="android_kernel_xiaomi_sm7635-modules" remote="flourite-kernel"
            revision="b27fa15cb0d9bc3ce7f63c35fad254afdbda986a" upstream="flourite-full-source" />
