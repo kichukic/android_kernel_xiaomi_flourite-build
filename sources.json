@@ -7,7 +7,7 @@
   },
   "modules": {
     "path": "../flourite-source-modules",
-    "revision": "4a5d115e62219dacc1ba19452e50893591fa14c9",
+    "revision": "0f5c96ed416c327deccb92dff12b4efcd5581376",
     "repository": "https://github.com/xiaomi-flourite-sm7635/android_kernel_xiaomi_sm7635-modules",
     "branch": "flourite-full-source"
   },
