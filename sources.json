@@ -11,7 +11,7 @@
   },
   "devicetrees": {
     "path": "../sm7635-devicetrees",
-    "revision": "80b34b79ece6468eff9b173d33a58fc15ac02dbf",
+    "revision": "12b3ba0b359d219abe79310e70daefea996f0488",
     "branch": "flourite-source-dt"
   },
   "clang": "r487747c",
