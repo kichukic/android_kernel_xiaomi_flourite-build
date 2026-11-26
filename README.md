@@ -50,3 +50,11 @@ three supported base trees before packaging.
 
 Verify `dist/SHA256SUMS` before using standalone outputs. Module signatures
 use the matching build's generated key; never publish that private key.
+
+## Host regression checks
+
+Run `python3 -m unittest discover -s tests` from this directory. The EXT4
+compatibility test compiles the actual buddy-cache helpers with a host C
+compiler and UndefinedBehaviorSanitizer, exercising cache misses, allocation
+failures and folio reference/lock cleanup against the 6.1 NULL-returning API.
+It does not mount a filesystem or replace runtime testing on the device.
