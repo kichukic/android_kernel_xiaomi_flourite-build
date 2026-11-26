@@ -1,19 +1,19 @@
 {
   "kernel": {
     "path": "../sm7635",
-    "revision": "a95946de578d7d79325badfb87aba60c56d4cdc6",
+    "revision": "093fdf4fbe91e4585f18851d752faa2689f26191",
     "repository": "https://github.com/xiaomi-flourite-sm7635/android_kernel_xiaomi_sm7635",
     "branch": "lineage-24.0"
   },
   "modules": {
     "path": "../flourite-source-modules",
-    "revision": "df4f0b81963b2b391645267e196941a1a9cf32c5",
+    "revision": "696088e26b1b1a9d87e6bea328d7142e35c7d5fd",
     "repository": "https://github.com/xiaomi-flourite-sm7635/android_kernel_xiaomi_sm7635-modules",
     "branch": "flourite-full-source"
   },
   "devicetrees": {
     "path": "../sm7635-devicetrees",
-    "revision": "2d1ece89217f46dac3dc99292809b836b2d7c612",
+    "revision": "12b3ba0b359d219abe79310e70daefea996f0488",
     "repository": "https://github.com/xiaomi-flourite-sm7635/android_kernel_xiaomi_sm7635-devicetrees",
     "branch": "lineage-24.0"
   },
