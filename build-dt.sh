@@ -33,7 +33,7 @@ for tree in "${trees[@]}"; do
     case "$tree" in */*) target=techpack ;; *) target=base ;; esac
     cp "$FLOURITE_KERNEL_OUT/arch/arm64/boot/dts/vendor/qcom/$tree" "$work/$target/"
 done
-"${FLOURITE_PYTHON:-python3}" "$top/vendor/lineage/build/tools/merge_dtbs.py" \
+"${FLOURITE_PYTHON:-python3}" "$top/vendor/rr/build/tools/merge_dtbs.py" \
     --base "$work/base" --techpack "$work/techpack" --out "$work/merged"
 # Verify the final overlay for each supported base using libfdt too.
 "${FLOURITE_PYTHON:-python3}" "$here/package-dt.py" "$work/merged" "$work" \

@@ -25,6 +25,8 @@ export FLOURITE_KERNEL_OUT="$work/kernel"
 export FLOURITE_MODULES_WORK="$work/modules/qcom/opensource"
 mkdir -p "$work/modules" "$FLOURITE_KERNEL_OUT"
 git -C "$FLOURITE_MODULES_SRC" archive HEAD | tar -x -C "$work/modules"
+ln -sfn "$work/modules" "$work/sm7635-modules"
+find "$work/modules" -type f \( -name "*.h" -o -name "Kbuild" -o -name "Makefile" \) -exec sed -i -e "s|../../../../../sm7635-modules|$work/modules|g" -e "s|../../../../sm7635-modules|$work/modules|g" -e "s|\$(srctree)/../sm7635-modules|$work/modules|g" {} +
 export KBUILD_BUILD_USER=lineage KBUILD_BUILD_HOST=flourite
 export KBUILD_BUILD_VERSION=1
 export KBUILD_BUILD_TIMESTAMP
