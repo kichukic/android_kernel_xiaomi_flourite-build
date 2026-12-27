@@ -18,6 +18,10 @@ Copy `manifest.xml` to `.repo/local_manifests/flourite-kernel.xml` and sync
 those four paths. Replace any existing manifest entries for the same paths.
 Keep the manifest revisions aligned with `sources.json` when updating inputs.
 
+Lineage runs `headers_install` in the kernel checkout. Keep
+`flourite-source-modules` next to `sm7635` so userspace and the kernel
+use the same driver sources. The header export requires `rsync`.
+
 Install Android Clang r487747c at `kernel/prebuilts/clang-r487747c` and the
 matching kernel build-tools (pahole 1.23) at `kernel/prebuilts/build-tools-2023`.
 The Lineage checkout supplies `external/dtc`, `system/libufdt`, the overlay

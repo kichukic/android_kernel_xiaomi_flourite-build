@@ -6,10 +6,10 @@
            revision="lineage-24.0" />
   <project path="kernel/xiaomi/sm7635"
            name="android_kernel_xiaomi_sm7635" remote="flourite-kernel"
-           revision="093fdf4fbe91e4585f18851d752faa2689f26191" upstream="lineage-24.0" />
+           revision="50d7bb2f107432c8a537f13f3ac9f65d5535fc55" upstream="lineage-24.0" />
   <project path="kernel/xiaomi/flourite-source-modules"
            name="android_kernel_xiaomi_sm7635-modules" remote="flourite-kernel"
-           revision="696088e26b1b1a9d87e6bea328d7142e35c7d5fd" upstream="flourite-full-source" />
+           revision="0fc2207efc5272a351d347a074cf5b5e38efe75b" upstream="flourite-full-source" />
   <project path="kernel/xiaomi/sm7635-devicetrees"
            name="android_kernel_xiaomi_sm7635-devicetrees" remote="flourite-kernel"
            revision="12b3ba0b359d219abe79310e70daefea996f0488" upstream="lineage-24.0" />
