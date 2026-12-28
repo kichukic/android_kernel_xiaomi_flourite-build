@@ -1,13 +1,13 @@
 {
   "kernel": {
     "path": "../sm7635",
-    "revision": "50d7bb2f107432c8a537f13f3ac9f65d5535fc55",
+    "revision": "41c5824abab3c1e6fab9a87a5fe97542710f3792",
     "repository": "https://github.com/xiaomi-flourite-sm7635/android_kernel_xiaomi_sm7635",
     "branch": "lineage-24.0"
   },
   "modules": {
     "path": "../flourite-source-modules",
-    "revision": "0fc2207efc5272a351d347a074cf5b5e38efe75b",
+    "revision": "fc6e456a7e22327bbc61a74478afad0dbf93e936",
     "repository": "https://github.com/xiaomi-flourite-sm7635/android_kernel_xiaomi_sm7635-modules",
     "branch": "flourite-full-source"
   },
