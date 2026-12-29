@@ -4,10 +4,10 @@
   <remote name="kichukic" fetch="https://github.com/kichukic" />
   <project path="kernel/xiaomi/flourite-build"
            name="android_kernel_xiaomi_flourite-build" remote="kichukic"
-           revision="flourite-6.1.196" />
+           revision="flourite-6.1.196-ksu-3.4.2" />
   <project path="kernel/xiaomi/sm7635"
            name="android_kernel_xiaomi_sm7635" remote="kichukic"
-           revision="a628ca16ed76dc84717adc76dd00b2b6c56f5c1b" upstream="flourite-6.1.196" />
+           revision="e34f51bbf531dbf95848e6454527ffb2fb62da9a" upstream="flourite-6.1.196-ksu-3.4.2" />
   <project path="kernel/xiaomi/flourite-source-modules"
            name="android_kernel_xiaomi_sm7635-modules" remote="kichukic"
            revision="48ca4ecf5d45ef9e2cc27f849c67506c4aa27164" upstream="flourite-6.1.196" />
