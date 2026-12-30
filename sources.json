@@ -7,9 +7,9 @@
   },
   "modules": {
     "path": "../flourite-source-modules",
-    "revision": "48ca4ecf5d45ef9e2cc27f849c67506c4aa27164",
+    "revision": "6f571d7a492f6334b0c7966e1e3f37ae2433685f",
     "repository": "https://github.com/kichukic/android_kernel_xiaomi_sm7635-modules",
-    "branch": "flourite-6.1.196"
+    "branch": "flourite-tfa-stereo-reuse"
   },
   "devicetrees": {
     "path": "../sm7635-devicetrees",
