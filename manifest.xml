@@ -6,7 +6,7 @@
            revision="flourite-rr-17.0-next" />
   <project path="kernel/xiaomi/sm7635"
            name="android_kernel_xiaomi_sm7635" remote="kichukic"
-           revision="46a1001aeca6ce955ba0a650bf426d4effc964d0" upstream="flourite-6.1.196-lz4" />
+           revision="f9605e2b01cd758a1a252a5086d84b05da5b6448" upstream="flourite-6.1.196-lz4-ksu-uapi7" />
   <project path="kernel/xiaomi/flourite-source-modules"
            name="android_kernel_xiaomi_sm7635-modules" remote="kichukic"
            revision="6f571d7a492f6334b0c7966e1e3f37ae2433685f" upstream="flourite-tfa-stereo-reuse" />
