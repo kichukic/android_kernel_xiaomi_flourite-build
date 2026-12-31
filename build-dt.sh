@@ -19,8 +19,8 @@ ufdt="$top/system/libufdt"
     "$ufdt/ufdt_node.c" "$ufdt/ufdt_node_pool.c" "$ufdt/ufdt_prop_dict.c" \
     "$ufdt/sysdeps/libufdt_sysdeps_posix.c" "$ufdt/tests/src/ufdt_overlay_test_app.c" \
     "$ufdt/tests/src/util.c" "$work/tools/libfdt/libfdt.a" -o "$work/tools/ufdt_apply_overlay"
-export PATH="$work/tools:$PATH" PYTHONHASHSEED=0
 source "$here/common.sh"
+export PATH="$work/tools:$PATH" PYTHONHASHSEED=0
 mapfile -t trees < "$here/dt-sources.list"
 targets=()
 for tree in "${trees[@]}"; do targets+=("vendor/qcom/$tree"); done
