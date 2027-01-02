@@ -35,7 +35,7 @@ if not (Path(os.environ['FLOURITE_MUSL_SYSROOT']) / 'include').is_dir():
 top = Path(os.environ['FLOURITE_ANDROID_TOP'])
 for relative in ('external/dtc/Makefile', 'system/libufdt/ufdt_overlay.c',
                  'system/libufdt/utils/src/mkdtboimg.py',
-                 'vendor/lineage/build/tools/merge_dtbs.py'):
+                 'vendor/rr/build/tools/merge_dtbs.py'):
     if not (top / relative).is_file():
         raise SystemExit(f'Missing Lineage DT build input: {relative}')
 module_root = Path(os.environ['FLOURITE_MODULES_SRC']) / 'qcom/opensource'
