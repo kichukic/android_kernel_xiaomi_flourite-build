@@ -3,7 +3,7 @@
     "path": "../sm7635",
     "revision": "af5578d4f19f5559607e4b0b2f2e7a9bdf5e8607",
     "repository": "https://github.com/kichukic/android_kernel_xiaomi_sm7635",
-    "branch": "flourite-6.1.196-lufrz"
+    "branch": "flourite-6.1.196-hijack"
   },
   "modules": {
     "path": "../flourite-source-modules",
