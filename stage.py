@@ -4,6 +4,7 @@
 import argparse
 from collections import defaultdict
 import hashlib
+import json
 from pathlib import Path
 import shutil
 import struct
@@ -23,13 +24,17 @@ def names(path):
             if line.strip() and not line.lstrip().startswith('#')]
 
 
-def module_info(path):
+def module_info(path, clang):
     with path.open('rb') as stream:
         elf = ELFFile(stream)
         require(elf.elfclass == 64 and elf.little_endian and
                 elf['e_machine'] == 'EM_AARCH64', f'Unexpected module architecture: {path}')
         modinfo = elf.get_section_by_name('.modinfo')
         require(modinfo is not None, f'Missing module metadata: {path}')
+        comment = elf.get_section_by_name('.comment')
+        compilers = {item for item in comment.data().split(b'\0') if b'clang version' in item} if comment else set()
+        require(compilers and all(f'based on {clang}'.encode() in item for item in compilers),
+                f'Built with another compiler: {path}: {compilers}')
         info = dict(item.decode().split('=', 1) for item in modinfo.data().split(b'\0')
                     if b'=' in item)
         section = elf.get_section_by_name('__versions')
@@ -46,6 +51,9 @@ def module_info(path):
 def validate(kernel, modules, here):
     release = (kernel / 'include/config/kernel.release').read_text().strip()
     config = set((kernel / '.config').read_text().splitlines())
+    clang = json.loads((here / 'sources.json').read_text())['clang']
+    require(any(line.startswith('CONFIG_CC_VERSION_TEXT=') and f'based on {clang}' in line for line in config),
+            f'Kernel was not configured with clang {clang}')
     require('CONFIG_SECURITY_SELINUX=y' in config, 'SELinux must be enabled')
     require('CONFIG_MODULE_SIG=y' in config, 'Module signing must be enabled')
     require('CONFIG_MODULE_SIG_PROTECT=y' in config, 'Keep module signature protection')
@@ -79,7 +87,7 @@ def validate(kernel, modules, here):
             exports[symbol] = entry
     dependencies = {}
     for name, path in selected.items():
-        info, versions, undefined = module_info(path)
+        info, versions, undefined = module_info(path, clang)
         require(info['vermagic'].split()[0] == release, f'Kernel release mismatch: {name}')
         dependencies[name] = set()
         for symbol in undefined + ['module_layout']:
